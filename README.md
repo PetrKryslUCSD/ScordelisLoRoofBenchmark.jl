@@ -1,6 +1,7 @@
 # ScordelisLoRoofBenchmark.jl
 
-The barrel vault (Scordelis-Lo) roof benchmark implementation.
+The barrel vault (Scordelis-Lo) roof benchmark implementation. Refer to the [paper](https://doi.org/10.1016/j.cma.2026.119640)
+for details.
 
 ## Running
 
@@ -210,7 +211,7 @@ The names of all these files start with `scolo-`:
 
 ## Published results
 
-The results published in the paper "Barrel Vault (aka Scordelis-Lo roof) Benchmark", 
+The results published in the [paper "Barrel Vault (aka Scordelis-Lo roof) Benchmark"](https://doi.org/10.1016/j.cma.2026.119640), 
 accepted on 11/26/26 by the journal Computer Methods in Applied Mechanics and Engineering, 
 are obtained with the following commands:
 ```
